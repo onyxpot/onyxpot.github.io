@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://onyxpot.github.io/Vice-City-Portal/sitemap.xml
